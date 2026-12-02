@@ -39,7 +39,7 @@
     "sanitize-html": "1.18.2",
     "serialize-javascript": "2.1.0",
     "shelljs": "0.8.3",
-    "tar": "4.4.1",
+    "tar": "8.0.0",
     "underscore": "1.9.1",
     "validator": "13.6.0",
     "ws": "7.4.5",
